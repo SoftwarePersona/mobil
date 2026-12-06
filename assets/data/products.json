@@ -1,0 +1,98 @@
+[
+  {
+    "id": "fincan",
+    "name": "Kıyı Seramik Fincan",
+    "category": "Sofra",
+    "price": 34900,
+    "description": "Sıcak bir kahveye, sakin bir başlangıca. Yumuşak hatları ve geniş kulpu ile her gün elinin altında tutmak isteyeceğin bir fincan.",
+    "material": "Sırlı seramik",
+    "dimensions": "280 ml · 8 × 9 cm",
+    "color": "Kum beji",
+    "featured": true,
+    "image": "assets/images/fincan.png"
+  },
+  {
+    "id": "vazo",
+    "name": "İz Çizgili Vazo",
+    "category": "Yaşam",
+    "price": 69000,
+    "description": "Bir dal çiçek ya da tek başına bir heykel. Çizgili yüzeyi ışıkla birlikte değişen küçük gölgeler oluşturur.",
+    "material": "Mat seramik",
+    "dimensions": "18 × 11 cm",
+    "color": "Kiremit",
+    "featured": true,
+    "image": "assets/images/vazo.png"
+  },
+  {
+    "id": "lamba",
+    "name": "Akşam Masa Lambası",
+    "category": "Aydınlatma",
+    "price": 149000,
+    "description": "Günün temposu yavaşlarken sıcak bir ışık. Mantar biçimli gövdesi, okuma köşesine yumuşak ve dengeli bir aydınlık taşır.",
+    "material": "Boyalı metal",
+    "dimensions": "32 × 24 cm",
+    "color": "Orman yeşili",
+    "featured": false,
+    "image": "assets/images/lamba.png"
+  },
+  {
+    "id": "tepsi",
+    "name": "Yalın Ahşap Tepsi",
+    "category": "Sofra",
+    "price": 57900,
+    "description": "Kahve molasının küçük sahnesi. Doğal ahşap dokusu, sofradan çalışma masasına kadar her yerde sıcak bir ayrıntı oluşturur.",
+    "material": "Masif meşe",
+    "dimensions": "28 × 18 × 2 cm",
+    "color": "Doğal meşe",
+    "featured": false,
+    "image": "assets/images/tepsi.png"
+  },
+  {
+    "id": "defter",
+    "name": "Rota Noktalı Defter",
+    "category": "Masaüstü",
+    "price": 22900,
+    "description": "Yeni fikirler, küçük çizimler ve uzun listeler için. Noktalı sayfaları, düşüncelerine yön verirken özgürlük alanı bırakır.",
+    "material": "Kâğıt · bez cilt",
+    "dimensions": "A5 · 160 sayfa",
+    "color": "Adaçayı",
+    "featured": false,
+    "image": "assets/images/defter.png"
+  },
+  {
+    "id": "saksi",
+    "name": "Filiz Seramik Saksı",
+    "category": "Yaşam",
+    "price": 45900,
+    "description": "Yeşil bir köşeye sade bir yuva. Dengeli formu ve doğal tonu, bitkinin kendi güzelliğine yer açar.",
+    "material": "Sırsız seramik",
+    "dimensions": "14 × 13 cm",
+    "color": "Toprak",
+    "featured": false,
+    "image": "assets/images/saksi.png"
+  },
+  {
+    "id": "mum",
+    "name": "Dingin Kokulu Mum",
+    "category": "Yaşam",
+    "price": 31900,
+    "description": "Akşamın küçük ritüeli. Seramik kabı ve odunsu koku karakteri, yaşam alanında sakin bir atmosfer oluşturur.",
+    "material": "Bitkisel mum · seramik kap",
+    "dimensions": "180 g · 8 × 9 cm",
+    "color": "Krem",
+    "featured": false,
+    "image": "assets/images/mum.png"
+  },
+  {
+    "id": "saat",
+    "name": "Çember Masa Saati",
+    "category": "Masaüstü",
+    "price": 89000,
+    "description": "Zamanı sade bir yüzle karşıla. Sayısız kadranı ve doğal ahşap çerçevesi, masanın üzerinde sessiz bir denge kurar.",
+    "material": "Meşe · metal",
+    "dimensions": "16 × 16 × 5 cm",
+    "color": "Meşe / kırık beyaz",
+    "featured": false,
+    "image": "assets/images/saat.png"
+  }
+]
