@@ -23,8 +23,8 @@ Bu proje bir katalog ve sepet simülasyonudur. Gerçek ödeme, üyelik veya sipa
 Flutter 3.35.7, Android Studio, Android SDK ve bir Android emülatörü veya USB hata ayıklaması açık bir Android cihaz gerekir. VS Code üzerinde Flutter ve Dart uzantıları kullanılabilir.
 
 ```sh
-git clone https://github.com/gecekodu/doku-mobil.git
-cd doku-mobil
+git clone https://github.com/SoftwarePersona/mobil.git
+cd mobil
 flutter pub get
 flutter doctor
 flutter devices
@@ -66,7 +66,7 @@ tools/generate_art.py             İllüstrasyon üretim aracı
 
 ## Teknik yaklaşım
 
-Katalog `rootBundle.loadString` ile okunur ve `Product.fromJson` ile Dart nesnelerine dönüştürülür. `toJson` ters dönüşümü sağlar. Ürünler `SliverGrid.builder`, sepet `ListView.separated` ile listelenir. SliverGrid, yönergedeki GridView yapısının başlık ve filtrelerle aynı kaydırma alanına yerleşen karşılığıdır.
+Katalog `rootBundle.loadString` ile okunur ve `Product.fromJson` ile Dart nesnelerine dönüştürülür. `toJson` ters dönüşümü sağlar. Ürünler `GridView.builder`, sepet `ListView.separated` ile listelenir. Izgara, başlık ve filtrelerle tek kaydırma alanını paylaşır.
 
 `Navigator.pushNamed` ile açılan `/product` rotasına ürün nesnesi `arguments` üzerinden aktarılır. `MaterialPageRoute` ekranı oluşturur. Arama ve filtreler `StatefulWidget` ve `setState`, sepet SDK içindeki `ChangeNotifier` ve `ListenableBuilder` ile güncellenir. Fiyatlar kuruş olarak tamsayı tutulur.
 

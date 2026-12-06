@@ -106,3 +106,10 @@ for density,size in [('mdpi',48),('hdpi',72),('xhdpi',96),('xxhdpi',144),('xxxhd
     q.rounded_rectangle((47,48,126,145),radius=33,outline='#FAF8F4',width=12)
     q.line((126,30,126,145),fill='#FAF8F4',width=12);q.ellipse((144,128,159,143),fill='#CA8D6E')
     icon.resize((size,size),Image.Resampling.LANCZOS).save(OUT.parents[1]/f'android/app/src/main/res/mipmap-{density}/ic_launcher.png')
+
+# iOS ve web hedeflerinde aynı marka simgesi.
+for folder in ['ios/Runner/Assets.xcassets/AppIcon.appiconset', 'web/icons']:
+    for path in (OUT.parents[1]/folder).glob('*.png'):
+        with Image.open(path) as old: size = old.size
+        icon.resize(size, Image.Resampling.LANCZOS).save(path)
+icon.resize((32,32),Image.Resampling.LANCZOS).save(OUT.parents[1]/'web/favicon.png')

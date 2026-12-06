@@ -265,18 +265,22 @@ class _CatalogScreenState extends State<CatalogScreen> {
                         : constraints.crossAxisExtent >= 600
                         ? 3
                         : 2;
-                    return SliverGrid.builder(
-                      gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
-                        crossAxisCount: columns,
-                        crossAxisSpacing: 14,
-                        mainAxisSpacing: 20,
-                        mainAxisExtent:
-                            constraints.crossAxisExtent / columns +
-                            112 * MediaQuery.textScalerOf(context).scale(1),
+                    return SliverToBoxAdapter(
+                      child: GridView.builder(
+                        shrinkWrap: true,
+                        physics: const NeverScrollableScrollPhysics(),
+                        gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+                          crossAxisCount: columns,
+                          crossAxisSpacing: 14,
+                          mainAxisSpacing: 20,
+                          mainAxisExtent:
+                              constraints.crossAxisExtent / columns +
+                              112 * MediaQuery.textScalerOf(context).scale(1),
+                        ),
+                        itemCount: products.length,
+                        itemBuilder: (_, index) =>
+                            _ProductCard(product: products[index]),
                       ),
-                      itemCount: products.length,
-                      itemBuilder: (_, index) =>
-                          _ProductCard(product: products[index]),
                     );
                   },
                 ),
