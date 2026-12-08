@@ -6,6 +6,14 @@ Gündelik yaşama eşlik eden nesneler için Flutter ile geliştirilmiş bir mob
 **Eğitim:** Software Persona · Mobil Uygulama Geliştirme  
 **Flutter:** 3.35.7 stable · **Dart:** 3.9.2
 
+## Ekran görüntüleri
+
+![Doku ekranları](docs/ekran-onizleme.png)
+
+[Ana sayfa](docs/screenshots/01-ana-sayfa.png) · [Ürün listesi](docs/screenshots/02-urun-listesi.png) · [Ürün detayı](docs/screenshots/03-urun-detayi.png) · [Sepet](docs/screenshots/04-sepet.png) · [Boş sepet](docs/screenshots/05-bos-sepet.png)
+
+Görüntüler Android emülatöründe çalışan uygulamadan alınmıştır. Proje kapsamı ve eğitim kazanımları [proje açıklamasında](docs/proje-notlari.md), doğrulama bilgileri [test sonuçlarında](docs/test-sonuclari.md) yer alır.
+
 ## Özellikler
 
 - Sekiz ürün, dört kategori ve özgün yerel illüstrasyonlar.
@@ -21,6 +29,8 @@ Bu proje bir katalog ve sepet simülasyonudur. Gerçek ödeme, üyelik veya sipa
 ## Çalıştırma
 
 Flutter 3.35.7, Android Studio, Android SDK ve bir Android emülatörü veya USB hata ayıklaması açık bir Android cihaz gerekir. VS Code üzerinde Flutter ve Dart uzantıları kullanılabilir.
+
+Windows üzerinde projeyi `C:\dev\mobil` gibi Türkçe karakter içermeyen kısa bir klasöre klonlayın. Flutter'ın shader derleyicisi Türkçe karakter içeren yollarda dosya yazma hatası verebilir. Android derleme yapılandırması Gradle 8.14 ve NDK 27.0.12077973 kullanır; eksik bileşenler ilk derlemede indirilir.
 
 ```sh
 git clone https://github.com/SoftwarePersona/mobil.git

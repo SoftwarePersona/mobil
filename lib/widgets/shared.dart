@@ -14,7 +14,10 @@ class CartButton extends StatelessWidget {
       child: IconButton(
         key: const Key('open-cart'),
         tooltip: 'Sepetim (${cart.count} ürün)',
-        onPressed: () => Navigator.pushNamed(context, '/cart'),
+        onPressed: () {
+          ScaffoldMessenger.of(context).hideCurrentSnackBar();
+          Navigator.pushNamed(context, '/cart');
+        },
         icon: Badge(
           isLabelVisible: cart.count > 0,
           label: Text('${cart.count}'),

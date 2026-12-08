@@ -6,9 +6,13 @@ import 'package:mini_katalog/app.dart';
 void main() {
   final binding = IntegrationTestWidgetsFlutterBinding.ensureInitialized();
   const screenshots = bool.fromEnvironment('SCREENSHOTS');
+  var converted = false;
   Future<void> capture(String name, WidgetTester tester) async {
     if (!screenshots) return;
-    await binding.convertFlutterSurfaceToImage();
+    if (!converted) {
+      await binding.convertFlutterSurfaceToImage();
+      converted = true;
+    }
     await tester.pumpAndSettle();
     await binding.takeScreenshot(name);
   }

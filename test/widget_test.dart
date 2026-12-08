@@ -73,7 +73,7 @@ void main() {
     await tester.pumpAndSettle();
     await tester.tap(find.byKey(const Key('product-fincan')));
     await tester.pumpAndSettle();
-    expect(find.text('Nesnenin hikâyesi'), findsOneWidget);
+    expect(find.text('Ürün detayı'), findsOneWidget);
     await tester.tap(find.byKey(const Key('add-to-cart')));
     await tester.pumpAndSettle();
     await tester.tap(find.byKey(const Key('open-cart')).last);

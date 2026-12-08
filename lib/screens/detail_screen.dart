@@ -11,7 +11,7 @@ class DetailScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Scaffold(
     appBar: AppBar(
-      title: const Text('Nesnenin hikâyesi'),
+      title: const Text('Ürün detayı'),
       actions: [CartButton(cart: cart)],
     ),
     body: SingleChildScrollView(
